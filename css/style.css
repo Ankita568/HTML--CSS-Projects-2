@@ -1,0 +1,744 @@
+			*{
+				padding:0;
+				margin:0;
+			}
+			/*header styles*/
+			header{
+				position: sticky;
+				top:0;
+				width: 100%;
+				z-index: 2;
+			}
+			.header-top{
+				background-color: #63ab45;
+				padding:15px;
+				color:white;
+				display:flex;
+				justify-content:space-between;
+			}
+			.header-top ul{
+				list-style-type:none;
+				display:flex;
+				gap:15px;
+			}
+			.header-top ul li i{
+				margin-right:5px;
+				
+			}
+			.header-top-list2 li a{
+				color:white;
+				text-decoration:none;
+			}
+			.header-top-list2 li a:hover{
+				color:tomato;
+			}
+			.header-top-list2 .search i:hover{
+				color:#333;
+
+			}
+			.header-top-list3{
+				position:relative;
+				left:-50px;
+			}
+			.header-top-list3 li{
+				margin:0 5px;
+			}
+			.header-top-list3 li i:hover{
+				color:#333;
+				
+			}
+			.header-bottom{
+				position: sticky;
+				top: 0;
+				background-color: #ffffff;
+				padding:15px 120px;
+				display:flex;
+				justify-content:space-between;
+				align-items:center;
+			}
+			.header-bottom .logo{
+				font-size:24px;
+				font-weight:bold;
+				color:#63ab45;
+			}
+			.header-bottom .header-bottom-list ul{
+				list-style-type:none;
+				display:flex;
+				gap:40px;
+			}
+			.header-bottom .header-bottom-list ul li a{
+				text-decoration:none;
+				color:#333;
+				font-weight:bold;
+				font-size: 16px;
+			}
+			.header-bottom .header-bottom-list ul li i{
+				color:#63ab45;
+				background-color: #bfd3b7;
+				padding:8px;
+				border-radius: 100%;
+				position:relative;
+				bottom:5px;
+
+			}
+			.header-bottom .header-bottom-list ul li i:hover{
+				color:#bfd3b7;
+				background-color: #63ab45;
+			}
+			.header-bottom-list ul li select{
+				border:none;
+				font-size: 14px;
+				width:100px;
+				font-weight: bold;
+			}
+			.header-bottom-list ul li option{
+				width:200px;
+				font-size: 20px;
+				background-color:#ffffff;
+				color:rgb(0, 0, 0);
+			}
+			/*Main Styles*/
+			
+			.main{
+				padding:20px 120px;
+				background-image: url(https://curlytales.com/wp-content/uploads/2023/06/valley-of-flowers-2.jpg);
+				background-size: cover;
+				height: 800px;
+				
+			}
+			.main h3{
+				margin-top: 100px;
+				text-align: center;
+				color:#fff;
+				font-size: 18px;
+				margin-bottom:10px;
+				background-color: #d88519;
+				width:150px;
+				padding:10px 0px;
+				transform: rotate(-15deg);
+				position: relative;
+				left:180px;
+				top:160px;
+			}
+			.main > h1{
+				color:#fff;
+				text-align: center;
+				font-size: 60px;
+				margin-bottom:20px;
+				margin-top: 140px;
+			}
+			.main p{
+				color:#fff;
+				text-align: center;
+				font-size: 25px;
+				margin-bottom:30px;
+			}
+			.main form{
+				display: flex;
+				justify-content: space-between;
+				border:2px solid #fff;
+				padding: 15px;
+				background-color: #fff;
+				border-radius: 5px;
+				width:1200px;
+				position: relative;
+                left: 70px;
+			}
+			.main form label{	
+				color:#b7b4b4;
+				font-size: 18px;
+				width:150px;
+			}
+			.main form input{
+				
+				width:150px;
+				border:none;
+				border-bottom: 2px solid #868484;
+			}
+			form .display-block{
+				display:block;
+				margin:20px 0px;
+			}
+			form button{
+				margin-top: 20px;
+				background-color: #63ab45;
+				color:#fff;
+				border:none;
+				padding:25px 50px;
+				border-radius: 5px;
+				cursor: pointer;
+			}
+			form button:hover{
+				background-color: #6eb251;
+			}
+			.main > h2{
+				color:#fff;
+				text-align: center;
+				font-size: 40px;
+				font-weight: 100;
+				margin-top: 150px;
+			}
+
+		
+			/*popular section styles*/
+			.popular-activities{
+				padding:0px 120px;
+				margin-top: 50px;
+				background-color: #eff3ec;
+				padding-top: 300px;
+				
+			}
+			.popular-activities > h3{
+				color:#63ab45;
+				background-color: #caebbe;
+				font-size: 18px;
+				width:200px;
+				text-align: center;
+				padding:10px 5px;
+				border-radius: 5px;
+				margin-bottom:10px;
+				position: relative;
+				left:535px;
+			}
+			.popular-activities > h1{
+				font-size: 50px;
+				color:#333;
+				margin:30px 0px;
+				text-align: center;
+			}
+			.popular-activities-container{
+				display:flex;
+				gap:20px;
+			}
+			.popular-activities-card{
+				background-color: #fff;
+				padding:20px;
+				border-radius: 5px;
+				width:200px;
+				box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+				position: relative;
+			   display: inline-block;
+			   padding: 14px 28px;
+			   font-size: 16px;
+			   color: black;
+			   text-decoration: none;
+			   overflow: hidden;
+			   z-index: 1;
+			   transition: color 0.5s ease;
+				
+			}
+			.popular-activities-card::after {
+			  content: "";
+			  position: absolute;
+			  top: 0;          
+			  left: 0;
+			  width: 100%;
+			  height: 0;
+			  background: #63ab45;
+			  transition: height 0.5s ease;
+			  z-index: -1;
+			}
+		   .popular-activities-card:hover::after {
+			   height: 100%;
+			}
+			.popular-activities-card:hover {
+			   color: white;
+			}
+			.popular-activities-card > h2{
+				
+				margin-bottom:10px;
+			}
+			.popular-activities-card > p{
+				font-size: 15px;
+				color:#111010;
+				line-height: 1.5;
+			}
+			.popular-activities-card i{
+				font-size: 50px;
+				color:#63ab45;
+				margin:15px 0px;
+			}
+			.popular-line{
+				width:30px;
+				height: 3px;
+				background-color: black;
+				margin:10px 0px;
+			}
+			.popular-activities-card:hover{
+				color:#fff;
+			}
+			.popular-activities-card:hover i{
+				color:#fff;
+			}
+			.popular-activities-card:hover .popular-line{
+				background-color: #fff;
+				width:50px;
+			}
+			.popular-activities-card:hover p{
+				color:#fff;
+			}
+			.popular-activities button{
+				margin-top: 20px;
+				background-color: #ebe8e8;
+				color:black;
+				border:none;
+				padding:10px 15px;
+				border-radius: 5px;
+				cursor: pointer;
+				font-size: 20px;
+				opacity: 0;
+			}
+			.popular-activities-btn-left{
+				position: relative;
+				bottom:180px;
+				left:-30px;
+			}
+			.popular-activities-btn-right{
+				position: relative;
+				bottom:180px;
+				left:1225px;
+			}
+			.popular-activities:hover button{
+				opacity: 1;
+			}
+
+
+
+			/*gallery section styles*/
+			.gallery{
+				padding:20px 120px;
+				display:flex;
+				gap:20px;
+				justify-content:space-between;
+			}
+			.gallery-left{
+				background-image:url(https://tse4.mm.bing.net/th/id/OIP.JFqOXf8-Waw9gDdkJJMD2QHaE8?pid=Api&P=0&h=220);
+				background-size: cover;
+				border-radius:10px;
+				padding:10px;
+				width:33%;
+				height:250px;
+			}
+			.gallery-left-booking{
+				background-color: rgba(0, 0, 0, 0.5);
+				position: relative;
+				top: 190px;
+				padding: 7px;
+				left: -10px;
+				width: 428px;
+				color:white;
+				
+			}
+			.gallery-left > h3{
+				font-size: 17px;
+				margin: 0;
+			
+			}
+			.gallery-left > h2{
+				font-size:25px;
+			}
+			.gallery-right{
+				background-image:url(https://tse4.mm.bing.net/th/id/OIP.ieUn0om5lZif2ecR5WeR4QHaEJ?pid=Api&P=0&h=220);
+				background-size:cover;
+				border-radius:10px;
+				padding:10px;
+				width:65%;
+				overflow:hidden;
+				text-align:center;
+				transition: transform 0.3s ease;;
+			}
+			.gallery-right:hover h1{
+				transform: scale(1.05);
+			}
+			.gallery-right:hover h2{
+				transform: scale(1.05);
+			}
+			.gallery-right:hover button{
+				transform: scale(1.05);
+			}
+			
+			.gallery-right > h3{
+				background-color: orange;
+				width: 131px;
+				color:#007aff;
+				padding: 5px 48px;
+				position: relative;
+				left: 634px;
+				top: 33px;
+				rotate: 45deg;
+			}
+			.gallery-right > h1{
+				color:orange;
+				margin:20px 0;
+				
+			}
+			.gallery-right > h2{
+				margin:20px 0;
+			}
+			.gallery-right button{
+				border: 2px solid white;
+				border-radius: 60px;
+				background-color: #63ab45;
+				color: white;
+				padding: 10px 15px;
+				font-size: 19px;
+				
+			}
+			
+			/* trek tours */
+			.treking-tours{
+				padding:30px;
+				margin-top: 50px;
+			}
+			.treking-tours > h2{
+					color: #63ab45;
+					background-color: #caebbe;
+					font-size: 18px;
+					width: 125px;
+					text-align: center;
+					padding: 10px 5px;
+					border-radius: 5px;
+					margin-bottom: 10px;
+					position: relative;
+					left:660px	;
+			}
+			.treking-tours > h1{
+				font-size: 50px;
+				color: #333;
+				margin: 30px 0px;
+				text-align: center;
+			}
+			.treking-tours-container{
+				display: flex;
+				gap: 30px;
+				flex-wrap: wrap;
+			}
+			.treking-tours-card{
+				background-color: #fff;
+				border-radius: 5px;
+				width: 340px;
+				box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+				position: relative;
+				height: 326px;
+			}
+			.treking-tours-card h3{
+				position: absolute;
+				top: 5px;
+				right: 10px;
+				font-size: 25px;
+				cursor: pointer;
+				color:#ebe8e8;
+			}
+			.treking-tours-card img{
+				width: 100%;
+				border-radius: 5px;
+				margin-bottom: 15px;
+			}
+			.treking-tours-card-desc h4{
+				font-size: 20px;
+				color: #333;
+				margin-bottom: 10px;
+
+			}
+			.treking-tours-card-desc h4:hover{
+				color:#63ab45;
+			}
+			.trek-card-line{
+				height: 1px;
+				background-color: black;
+			}
+			.treking-tours-card-desc{
+				padding: 20px 10px;
+				border-radius: 20px;
+				position: relative;
+				top: -45px;
+				background: white;
+			}
+			.treking-tours-card-desc ul{
+				list-style-type:none;
+				color:#111010;
+				display:flex;
+				gap:40px;
+				margin-top:20px;
+			}
+			.treking-tours-card-desc ul li i{
+				color:#63ab45;
+			}
+			.treking-tours-card-desc ul li a{
+				text-decoration:none;
+				color:#333;
+				font-weight: bold;
+			}
+			.treking-tours-card-desc ul li a:hover{
+				color:#63ab45;
+			}
+
+			/*destination section styles*/
+			.destination{
+				padding:20px;
+				background-image: url(https://wallpapers.com/images/hd/pure-black-matte-background-kq36fhwaowtjanhm.jpg);
+				background-size: cover;
+				height:600px;
+				color:#fff;
+			}
+			.destination > h2{
+				color:orange;
+				background-color: rgb(187 150 87 / 30%);
+				font-size: 18px;
+				width: 200px;
+				text-align: center;
+				padding: 10px 5px;
+				border-radius: 5px;
+				margin-bottom: 10px;
+				position: relative;
+				left: 600px	;
+			}
+		   
+			.destination > h1{
+				font-size: 60px;
+				color:#fff;
+				margin: 30px 0px;
+				text-align: center;
+			}
+			.destination-container{
+				display:flex;
+				gap:30px;
+			}
+			.destination-card{
+			width: 260px;
+			padding: 1px;
+			height: 350px;
+			background-color: #fff;
+			border-radius:5px;
+
+			}
+			.destination-card img{
+				object-fit: contain;
+				width:100%;
+				border-radius:5px 5px 90px 90px;
+				border-bottom: rgb(255, 255, 255) 15px solid;
+			}
+			.destination-card:hover img{
+				border-bottom:green 15px solid;
+			}
+			.destination-card:hover i{
+
+				background-color: green;
+			}
+			.destination-card h1{
+				color:black;
+				position:relative;
+				top:-50px;
+				left:70px;
+			}
+			.destination i{
+			font-size: 25px;
+			color: white;
+			border-radius: 100%;
+			
+			padding: 15px;
+			background-color:orange;
+			position: relative;
+			left: 100px;
+			top:-44px
+			}
+
+			/*explore section styles*/
+			.explore{
+				display:block;
+				justify-content: center;
+				padding:20px 120px;
+				
+			}
+			.explore-box{
+				display:flex;
+				gap:40px;
+				background-color: rgb(179, 238, 179);
+				width:80%;
+				position:relative;
+				left:100px;
+				padding:20px 70px;
+				height: 100px;
+				justify-content: space-between;
+				align-items: center;
+				border-radius: 5px;
+			}
+			.explore-box i{
+				color:#63ab45;
+			}
+			.explore-box button{
+				padding: 20px;
+				background-color: #fff;
+				color:#63ab45;
+				border:none;
+				font-size: 20px;
+				font-weight:bold;
+				border-radius: 20px;
+			}
+			.news{
+				margin-top:50px;
+				display:flex;
+				justify-content: space-between;
+			}
+			.news-left h3{
+				  font-size:20px;
+				  font-weight: bold;
+				  background-color: rgb(218, 240, 218);
+				  color:#63ab45;
+				  width:150px;
+				  padding: 10px;
+				  border-radius: 5px;
+			}
+			.news-left h1{
+				  font-size:50px;
+				  font-weight: bold;
+			}
+			.news-right button{
+				background-color: #63ab45;
+				padding: 15px 30px;
+				border-radius: 10px;
+				color: white;
+				font-size: 25px;
+				border: none;
+
+			}
+
+			/*footer section styles*/
+			.footer{
+				background-color: #2e2e2e;
+			}
+			.footer1{
+				
+				
+				padding: 50px 120px;
+				margin-top: 100px;
+			}
+			.footer-top{
+				margin-top: 70px;
+				padding:50px 0;
+				
+			}
+			.footer-top ul{
+				display:flex;
+				gap:100px;
+				color:white;
+				list-style-type: none;
+
+			}
+			.footer-top ul li{
+				font-size: 25px;
+				font-weight: bold;
+			}
+
+			.footer-top ul li img{
+				height:70px;
+				width:70px;
+				color:white;
+				
+			}
+			.footer-top ul li i{
+				color:#ebe8e8;
+				height: 100px;
+				width: 100px;
+			}
+			.line-footer{
+				height:1px;
+				background-color: #333;
+
+			}
+			.footer-bottom{
+				display: flex;
+				gap:50px;
+			}
+			.footer-bottom1{
+				width:350px;
+				margin-top:50px;
+			}
+			.footer-bottom1 ul{
+				list-style-type: none;
+				display:flex;
+				gap:20px;
+			}
+			.footer-bottom1 img{
+				height:85px;
+				width:240px;
+			}
+			.footer-bottom1 ul li > img{
+				height:25px;
+				width:25px;
+			}
+			.footer-bottom1 ul li > img:hover{
+				color:white;
+			}
+			.footer-bottom1 p{
+				color: white;
+				line-height: 1.5;
+				font-size: 17px;
+				margin:20px 0;
+			}
+			.footer-bottom2 h2{
+
+				margin-top: 60px;
+				margin-bottom: 20px;
+				color:white;
+				font-size: 25px;
+			}
+			.footer-bottom2 ul{
+				list-style-type: none;
+
+			}
+			.footer-bottom2 ul li a{
+				text-decoration: none;
+				color: white;
+				font-size: 16px;
+				line-height: 2;
+			}
+			.footer-bottom2 ul li a:hover{
+				color:#63ab45;
+			}
+
+
+			.footer-bottom3 h2{
+
+				margin-top: 60px;
+				margin-bottom: 20px;
+				color:white;
+				font-size: 25px;
+			}
+			.footer-bottom3 ul{
+				list-style-type: none;
+
+			}
+			.footer-bottom3 ul li a{
+				text-decoration: none;
+				color: white;
+				line-height: 2;
+				font-size: 18px;
+			}
+			.footer-bottom4 h2{
+				color:white;
+				margin-top: 60px;
+				margin-bottom:20px;
+			}
+			.footer-bottom4 h3{
+				 color:rgb(183, 181, 181);
+				 margin-top:20px;
+				 font-size: 15px;
+
+			}
+			.footer-bottom4 p{
+				color: white;
+			}
+			.footer-copyright{
+				color:white;
+				background-color: black;
+				padding:20px;
+				text-align: center;
+				border:none;
+			}
+			.footer-partner{
+				color: white;
+				text-align: center;
+				padding:15px;
+				font-size: 13px;
+			}
